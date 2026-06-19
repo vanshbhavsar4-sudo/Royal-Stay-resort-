@@ -1,0 +1,37 @@
+<svg width="100%" height="100%" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#80d2ff" />
+      <stop offset="100%" stop-color="#c7f0ff" />
+    </linearGradient>
+    <linearGradient id="waterGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f7bcc" />
+      <stop offset="100%" stop-color="#57b3f9" />
+    </linearGradient>
+    <linearGradient id="buildingGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="36" fill="url(#skyGradient)" />
+  <circle cx="620" cy="120" r="80" fill="#ffe066" />
+  <path d="M0 360C120 320 220 340 320 310C420 280 520 320 620 300C720 280 820 340 900 330V560H0V360Z" fill="url(#waterGradient)" opacity="0.95" />
+  <path d="M0 420C120 380 220 400 320 370C420 340 520 380 620 360C720 340 820 400 900 390V560H0V420Z" fill="#8fd0ff" opacity="0.82" />
+  <path d="M80 330C120 300 180 300 220 320C260 340 320 340 360 320C400 300 460 310 500 330C540 350 600 340 640 320C680 300 740 320 780 330V560H80V330Z" fill="#f8fafc" />
+  <rect x="120" y="240" width="420" height="220" rx="28" fill="url(#buildingGradient)" stroke="#cbd5e1" stroke-width="6" />
+  <rect x="160" y="280" width="160" height="80" rx="18" fill="#bae6fd" />
+  <rect x="330" y="280" width="120" height="80" rx="18" fill="#bae6fd" />
+  <rect x="160" y="380" width="100" height="90" rx="16" fill="#e2e8f0" />
+  <rect x="290" y="380" width="100" height="90" rx="16" fill="#e2e8f0" />
+  <rect x="420" y="380" width="100" height="90" rx="16" fill="#e2e8f0" />
+  <path d="M520 210C520 210 560 250 520 310C520 310 500 290 520 210Z" fill="#22c55e" />
+  <path d="M520 210C520 210 500 240 540 270C540 270 580 250 520 210Z" fill="#16a34a" />
+  <path d="M520 210C520 210 500 240 520 280C520 280 470 270 520 210Z" fill="#059669" />
+  <path d="M520 210C520 210 500 240 510 285C510 285 460 260 520 210Z" fill="#10b981" />
+  <circle cx="160" cy="520" r="72" fill="#fde68a" />
+  <path d="M160 450C182 470 200 498 180 520C160 542 140 530 140 500C140 470 150 454 160 450Z" fill="#f59e0b" />
+  <path d="M160 450C138 470 120 498 140 520C160 542 180 530 180 500C180 470 170 454 160 450Z" fill="#fbbf24" />
+  <path d="M145 512L215 512" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <path d="M396 500C396 500 410 460 388 450C366 440 362 468 370 490C378 512 396 500 396 500Z" fill="#f43f5e" />
+  <path d="M420 500C420 500 430 470 405 462C380 454 374 485 388 500C402 515 420 500 420 500Z" fill="#f97316" />
+</svg>
